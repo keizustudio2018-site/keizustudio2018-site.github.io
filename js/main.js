@@ -273,7 +273,11 @@ const SCENES = [
       'images/americanaunt/05.jpg',
       'images/americanaunt/06.jpg',
       'images/americanaunt/07.jpg',
-      'images/americanaunt/08.jpg'
+      'images/americanaunt/08.jpg',
+      'images/americanaunt/09.jpg',
+      'images/americanaunt/10.jpg',
+      'images/americanaunt/11.jpg',
+      'images/americanaunt/12.jpg'
     ],
     desc: [
       '每個人身邊，似乎都有一位叛逆又時髦、搬去美國生活的姑姑！她家總有種說不出的混搭溫馨感——酒紅床鋪配格紋抱枕、繫滿紅蝴蝶結的純白聖誕樹，藤編櫃上還放著兩瓶準備開喝的酒，加上星星月亮燈串灑下的暖黃光影，就像走進美國電影裡的鄉村家庭場景。',
