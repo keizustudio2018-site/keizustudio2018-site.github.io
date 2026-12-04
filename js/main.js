@@ -258,6 +258,34 @@ const SCENES = [
     notes: [
       '部分顏色會有容易卡住放不下來的狀況，需要踩階梯上去將紙的底部先拉一段下來'
     ]
+  },
+  {
+    id: 'americanaunt',
+    en: 'CHRISTMAS AT AUNT’S',
+    zh: '美國姑姑家',
+    badge: '期間限定',
+    cover: 'images/americanaunt/01.jpg',
+    images: [
+      'images/americanaunt/01.jpg',
+      'images/americanaunt/02.jpg',
+      'images/americanaunt/03.jpg',
+      'images/americanaunt/04.jpg',
+      'images/americanaunt/05.jpg',
+      'images/americanaunt/06.jpg',
+      'images/americanaunt/07.jpg',
+      'images/americanaunt/08.jpg'
+    ],
+    desc: [
+      '每個人身邊，似乎都有一位叛逆又時髦、搬去美國生活的姑姑！她家總有種說不出的混搭溫馨感——酒紅床鋪配格紋抱枕、繫滿紅蝴蝶結的純白聖誕樹，藤編櫃上還放著兩瓶準備開喝的酒，加上星星月亮燈串灑下的暖黃光影，就像走進美國電影裡的鄉村家庭場景。',
+      '窩在床邊發呆、坐在樹下拆禮物，隨手一拍都是充滿故事感的復古美式聖誕大片。',
+      '聖誕限定棚景，展示至 2027/1/1。'
+    ],
+    notes: [
+      '此為聖誕節期間限定棚景，展示至 2027/1/1',
+      '棚內裝飾（酒瓶、燈串、聖誕樹掛飾等）皆為拍攝道具，請小心使用，如有毀損將視情況酌收修繕費用',
+      '所有道具及傢俱，歸還時請物歸原位',
+      '床單如有明顯沾到妝的痕跡，將酌收清潔費'
+    ]
   }
 ];
 
@@ -278,6 +306,7 @@ SCENES.forEach(scene => {
   card.className = 'scene-card';
   card.innerHTML = `
     <img src="${sceneCover(scene)}" alt="${scene.zh}" loading="lazy">
+    ${scene.badge ? `<span class="scene-card-badge">${scene.badge}</span>` : ''}
     <div class="scene-card-label">
       <span class="scene-card-en">${scene.en}</span>
       <span class="scene-card-zh">${scene.zh}</span>
